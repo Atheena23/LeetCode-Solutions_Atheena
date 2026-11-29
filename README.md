@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0016-3sum-closest) |
 | [0037-sudoku-solver](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0063-unique-paths-ii) |
 | [0611-valid-triangle-number](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0611-valid-triangle-number) |
 | [1472-design-browser-history](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/1472-design-browser-history) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/1584-min-cost-to-connect-all-points) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0063-unique-paths-ii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0509-fibonacci-number) |
 ## Recursion
