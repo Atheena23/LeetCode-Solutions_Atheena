@@ -124,4 +124,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0037-sudoku-solver) |
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0509-fibonacci-number) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Atheena23/LeetCode-Solutions_Atheena/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
